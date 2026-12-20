@@ -1,0 +1,381 @@
+{
+  "stage": "SINGER-06E-GEMINI",
+  "baseStage": "SINGER-06D-GEMINI",
+  "baseCommit06C": "40ef69a402f651a8fcc11f9903cbec76afc19716",
+  "baseCommit06D": "829f59106cd4ccb15282c7c3cd56f0ea524204b8",
+  "toleranceM": 2e-06,
+  "arch005Pediments": {
+    "auditAll4Facades": {
+      "East_Sheet6": [
+        "2-O077 (gable+spire, fixed)",
+        "2-O081 (cap, unified)",
+        "1-O008 (cap, unified)",
+        "1-O012 (cap, unified)"
+      ],
+      "South_Sheet4": [
+        "2-O129 (gable+roundel+cresting+ball, fixed)"
+      ],
+      "West_Sheet3": "no decorative gable/cap hoods (simple moulded surrounds; bay ARCH-011 untouched)",
+      "North_Sheet5": "no decorative gable/cap hoods (simple moulded surrounds)"
+    },
+    "rootCausesFixed": [
+      "Truncated diagonal raking rods on 2-O077 and 2-O129 chopped off at floor-2 ceiling Z=155in leaving 50in (1.27m) open apex gap",
+      "Disconnected floating 10-gon scroll circles with missing bellcast eaves curls (volutes) and missing central Gothic crown ornaments/finials",
+      "1-inch (25.4mm) floating air gap behind all 5 window pilasters (d=-4..-1in instead of flush d=-4..0in)",
+      "Inconsistent non-parametric lower entablature on 2-O129 vs 2-O077 and East cap family (missing pilaster neck bands, diamond drops, and upper inner arch moulding)",
+      "Open cylindrical end-cap seam at apex of shallow inner pediment across all 5 hoods"
+    ],
+    "totalNewTriangles": 8460,
+    "hoods": {
+      "1-O008": {
+        "level": 1,
+        "facade": "E",
+        "template": "cap",
+        "triangles": 748,
+        "halfSpan_in": 46.5,
+        "fullWidth_m": 2.3622,
+        "projection_mm": 279.4,
+        "wallSeatingGap_mm": 0.0,
+        "wallInteriorPenetration_mm": 0.0,
+        "symmetryErr_mm": 0.0,
+        "worldZRange_m": [
+          2.2564,
+          3.7347
+        ],
+        "aboveHead_in": 26.2,
+        "roofOrEaveClearance_mm": null
+      },
+      "1-O012": {
+        "level": 1,
+        "facade": "E",
+        "template": "cap",
+        "triangles": 748,
+        "halfSpan_in": 46.5,
+        "fullWidth_m": 2.3622,
+        "projection_mm": 279.4,
+        "wallSeatingGap_mm": 0.0,
+        "wallInteriorPenetration_mm": 0.0,
+        "symmetryErr_mm": 0.0,
+        "worldZRange_m": [
+          2.2564,
+          3.7347
+        ],
+        "aboveHead_in": 26.2,
+        "roofOrEaveClearance_mm": null
+      },
+      "2-O077": {
+        "level": 2,
+        "facade": "E",
+        "template": "east_spire",
+        "triangles": 2768,
+        "halfSpan_in": 50.559,
+        "fullWidth_m": 2.5684,
+        "projection_mm": 182.88,
+        "wallSeatingGap_mm": 0.0,
+        "wallInteriorPenetration_mm": 0.0,
+        "symmetryErr_mm": 0.0,
+        "worldZRange_m": [
+          6.3932,
+          9.8857
+        ],
+        "aboveHead_in": 105.5,
+        "roofOrEaveClearance_mm": 3373.09
+      },
+      "2-O081": {
+        "level": 2,
+        "facade": "E",
+        "template": "cap",
+        "triangles": 748,
+        "halfSpan_in": 46.5,
+        "fullWidth_m": 2.3622,
+        "projection_mm": 279.4,
+        "wallSeatingGap_mm": 0.0,
+        "wallInteriorPenetration_mm": 0.0,
+        "symmetryErr_mm": 0.0,
+        "worldZRange_m": [
+          6.3932,
+          7.8715
+        ],
+        "aboveHead_in": 26.2,
+        "roofOrEaveClearance_mm": 358.11
+      },
+      "2-O129": {
+        "level": 2,
+        "facade": "S",
+        "template": "south_roundel",
+        "triangles": 3448,
+        "halfSpan_in": 49.856,
+        "fullWidth_m": 2.5327,
+        "projection_mm": 182.88,
+        "wallSeatingGap_mm": 0.0,
+        "wallInteriorPenetration_mm": 0.0,
+        "symmetryErr_mm": 0.0,
+        "worldZRange_m": [
+          6.6246,
+          9.637
+        ],
+        "aboveHead_in": 86.6,
+        "roofOrEaveClearance_mm": 3490.39,
+        "southQuatrefoilClearance_mm": 2142.98
+      }
+    }
+  },
+  "preservedFrom06D": {
+    "dnRelocation": {
+      "oldCenterY_m": 9.293,
+      "oldFrontX_m": 3.61,
+      "newCenterY_m": 9.55908,
+      "newFrontX_m": 4.0,
+      "deltaY_mm": 266.08,
+      "deltaX_mm": 390.0,
+      "deltaZ_mm": 0.0,
+      "pureYInfeasibilityProof": {
+        "fixedFrontX_m": 3.61,
+        "r09ValleyLeftY_m": 8.970297,
+        "r09ValleyRightY_m": 10.162002,
+        "r09FlatWidth_m": 1.191705,
+        "dnFullWidth_m": 1.38,
+        "widthDeficit_mm": 188.295,
+        "minimaxBothCornersCut_mm": 121.838,
+        "minimumHorizontalXForZeroCut_m": 3.915518,
+        "minimumHorizontalYForZeroCut_m": 9.560612
+      },
+      "newBalance": {
+        "r09ValleyLeftY_m": 8.843047,
+        "r09ValleyRightY_m": 10.275114,
+        "r09FlatWidth_m": 1.432068,
+        "dnLeftEdgeY_m": 8.86908,
+        "dnRightEdgeY_m": 10.24908,
+        "valleyMarginLeft_mm": 26.033,
+        "valleyMarginRight_mm": 26.034,
+        "normalDistToR08_base_mm": 20.149,
+        "normalDistToR10_base_mm": 21.055,
+        "normalDistToR08_eave_mm": 826.747,
+        "normalDistToR10_eave_mm": 770.249
+      },
+      "spatialClearances": {
+        "baseElevationLeft_m": 9.156232,
+        "baseElevationRight_m": 9.156232,
+        "baseStep_mm": 0.0,
+        "oldBaseStep_mm": 448.919,
+        "sillBarClearance_mm": 158.71,
+        "casingClearance_mm": 148.66,
+        "beadClearance_mm": 131.26,
+        "revealClearance_mm": 129.52,
+        "frameClearance_mm": 209.2,
+        "glassClearance_mm": 287.82,
+        "passageMinHeadroom_mm": 2953.72,
+        "minCheekAndWallMarginToR08Valley_mm": 26.033,
+        "minCheekAndWallMarginToR10Valley_mm": 26.034,
+        "maxOvershootAboveDormerRoof_mm": 0.0,
+        "frontal9RayMinClearance4m_mm": 433.65,
+        "dormerPolyCount": 79,
+        "cheekPolyCount": 2,
+        "hoodPolyCount": 2,
+        "windowDimensionsPreserved": {
+          "width_m": 0.84,
+          "height_m": 1.39,
+          "sillZ_m": 9.39,
+          "eaveZ_m": 10.43,
+          "ridgeZ_m": 11.92,
+          "fullWidth_m": 1.38,
+          "wallDepth_m": 0.11
+        }
+      }
+    },
+    "roofRestoration": {
+      "r08Restored": true,
+      "r08CutAreaBefore_m2": 0.206733,
+      "r08CutAreaAfter_m2": 0.0,
+      "r09CutAreaAfter_m2": 6.985855,
+      "r09AreaConservationErr_m2": 7.653113698324887e-09,
+      "replacedFaces": [
+        "J1",
+        "J2",
+        "R03",
+        "R04",
+        "R05",
+        "R07",
+        "R09",
+        "R10",
+        "R11"
+      ]
+    },
+    "atticMetrics": {
+      "walkableArea_m2": 286.6614,
+      "netVolume_m3": 870.7074,
+      "envelopeVolume_m3": 882.7618,
+      "stairMinRunHeadroom_m": 1.9776,
+      "stairLandingHeadroom_m": 1.8325
+    },
+    "windowsMM": {
+      "DW1": [
+        148.53,
+        148.53,
+        54.1,
+        189.05,
+        2574.45,
+        2.97
+      ],
+      "DW2": [
+        148.53,
+        148.53,
+        54.1,
+        189.05,
+        2574.45,
+        -0.8
+      ],
+      "DS1": [
+        238.61,
+        238.61,
+        179.19,
+        309.9,
+        2606.0,
+        -0.33
+      ],
+      "DS2": [
+        238.61,
+        238.61,
+        179.19,
+        309.9,
+        2606.0,
+        -0.22
+      ],
+      "DN": [
+        98.38,
+        158.71,
+        129.52,
+        287.82,
+        2953.72,
+        266.31
+      ],
+      "DE1": [
+        332.27,
+        332.27,
+        280.16,
+        417.79,
+        3181.58,
+        1.39
+      ],
+      "DE2": [
+        163.43,
+        163.43,
+        76.05,
+        223.7,
+        3181.58,
+        0.26
+      ]
+    },
+    "dormers": {
+      "DW1": {
+        "oldBedZ_M": [
+          9.10465,
+          9.10465
+        ],
+        "bedZ_M": [
+          9.10465,
+          9.10465
+        ],
+        "baseStepMM": 0.0,
+        "newAboveMM": 0.0
+      },
+      "DW2": {
+        "oldBedZ_M": [
+          9.10465,
+          9.10465
+        ],
+        "bedZ_M": [
+          9.10465,
+          9.10465
+        ],
+        "baseStepMM": 0.0,
+        "newAboveMM": 0.0
+      },
+      "DS1": {
+        "oldBedZ_M": [
+          8.859601303032566,
+          8.859601303032566
+        ],
+        "bedZ_M": [
+          8.859601303032566,
+          8.859601303032566
+        ],
+        "baseStepMM": 0.0,
+        "newAboveMM": 0.0
+      },
+      "DS2": {
+        "oldBedZ_M": [
+          8.859601303032566,
+          8.859601303032566
+        ],
+        "bedZ_M": [
+          8.859601303032566,
+          8.859601303032566
+        ],
+        "baseStepMM": 0.0,
+        "newAboveMM": 0.0
+      },
+      "DN": {
+        "oldBedZ_M": [
+          9.449622222222223,
+          9.00070332326284
+        ],
+        "bedZ_M": [
+          9.156232024169185,
+          9.156232024169185
+        ],
+        "baseStepMM": 0.0,
+        "newAboveMM": 0.0
+      },
+      "DE1": {
+        "oldBedZ_M": [
+          8.94490765171504,
+          8.94490765171504
+        ],
+        "bedZ_M": [
+          8.94490765171504,
+          8.94490765171504
+        ],
+        "baseStepMM": 0.0,
+        "newAboveMM": 0.0
+      },
+      "DE2": {
+        "oldBedZ_M": [
+          9.118752,
+          9.118752
+        ],
+        "bedZ_M": [
+          9.118752,
+          9.118752
+        ],
+        "baseStepMM": 0.0,
+        "newAboveMM": 0.0
+      }
+    },
+    "chimneyGapsMM": {
+      "K1": [
+        35.28,
+        3.28
+      ],
+      "K2": [
+        47.04,
+        15.04
+      ],
+      "K3": [
+        47.46,
+        15.46
+      ],
+      "K4": [
+        46.2,
+        14.2
+      ]
+    },
+    "roofInvariants": {
+      "BC_m": 1.582667,
+      "deltaX_m": 0.9271,
+      "ridgeZ_m": 13.2588,
+      "J1_deg": 72.9135,
+      "J2_deg": 71.48
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "stage": "SINGER-06E-GEMINI",
+  "baseStage": "SINGER-06D-GEMINI",
+  "baseCommit06C": "40ef69a402f651a8fcc11f9903cbec76afc19716",
+  "baseCommit06D": "829f59106cd4ccb15282c7c3cd56f0ea524204b8",
+  "overallStatus": "PASS",
+  "passedCount": 5,
+  "totalCount": 5,
+  "checks": [
+    {
+      "id": "BASE-01",
+      "name": "Unmodified 04B, 05B, 06D-GEMINI, and 6 HABS TIFF checksums",
+      "status": "PASS",
+      "details": {
+        "04b_geometry_sha1": "81505199ef5f0b8de590827b5bbd28c7952b4bf2",
+        "05b_roof_sha1": "2130a1ef924134bb3aaa40d1d48cc56fc927cef2",
+        "06d_attic_bin_sha1": "0ff8ca715179a71bf5e272dae0bf710c84c57290",
+        "06d_attic_json_sha1": "30ca277c23b6178d85ad6960a068a717a21a7145",
+        "habs_tiff_verified": 6
+      }
+    },
+    {
+      "id": "REG-06D",
+      "name": "All SINGER-06D-GEMINI meshes, bars, DN dormer, roof, porch, and chimneys byte-identical",
+      "status": "PASS",
+      "details": {
+        "preservedMeshGroups": 41,
+        "preservedBars": 1097,
+        "addedHoodGroups": [
+          "hood1_trim",
+          "hood1_arch",
+          "hood2_trim",
+          "hood2_arch"
+        ]
+      }
+    },
+    {
+      "id": "ARCH-005-TEMPLATE",
+      "name": "Unified parametric templates verified across all 5 hoods (3 cap identical, 2 gable complete)",
+      "status": "PASS",
+      "details": {
+        "totalNewTriangles": 8460,
+        "degenerateTriangles": 0,
+        "capTemplateIdentical3of3": true
+      }
+    },
+    {
+      "id": "ARCH-005-GEOMETRY",
+      "name": "Symmetry, wall flush seating (0 mm gap), closed gable apexes, and roof/S-Q clearances verified",
+      "status": "PASS",
+      "details": {
+        "1-O008": {
+          "level": 1,
+          "facade": "E",
+          "template": "cap",
+          "triangles": 748,
+          "halfSpan_in": 46.5,
+          "fullWidth_m": 2.3622,
+          "projection_mm": 279.4,
+          "wallSeatingGap_mm": 0.0,
+          "wallInteriorPenetration_mm": 0.0,
+          "symmetryErr_mm": 0.0,
+          "worldZRange_m": [
+            2.2564,
+            3.7347
+          ],
+          "aboveHead_in": 26.2,
+          "roofOrEaveClearance_mm": null
+        },
+        "1-O012": {
+          "level": 1,
+          "facade": "E",
+          "template": "cap",
+          "triangles": 748,
+          "halfSpan_in": 46.5,
+          "fullWidth_m": 2.3622,
+          "projection_mm": 279.4,
+          "wallSeatingGap_mm": 0.0,
+          "wallInteriorPenetration_mm": 0.0,
+          "symmetryErr_mm": 0.0,
+          "worldZRange_m": [
+            2.2564,
+            3.7347
+          ],
+          "aboveHead_in": 26.2,
+          "roofOrEaveClearance_mm": null
+        },
+        "2-O077": {
+          "level": 2,
+          "facade": "E",
+          "template": "east_spire",
+          "triangles": 2768,
+          "halfSpan_in": 50.559,
+          "fullWidth_m": 2.5684,
+          "projection_mm": 182.88,
+          "wallSeatingGap_mm": 0.0,
+          "wallInteriorPenetration_mm": 0.0,
+          "symmetryErr_mm": 0.0,
+          "worldZRange_m": [
+            6.3932,
+            9.8857
+          ],
+          "aboveHead_in": 105.5,
+          "roofOrEaveClearance_mm": 3373.09
+        },
+        "2-O081": {
+          "level": 2,
+          "facade": "E",
+          "template": "cap",
+          "triangles": 748,
+          "halfSpan_in": 46.5,
+          "fullWidth_m": 2.3622,
+          "projection_mm": 279.4,
+          "wallSeatingGap_mm": 0.0,
+          "wallInteriorPenetration_mm": 0.0,
+          "symmetryErr_mm": 0.0,
+          "worldZRange_m": [
+            6.3932,
+            7.8715
+          ],
+          "aboveHead_in": 26.2,
+          "roofOrEaveClearance_mm": 358.11
+        },
+        "2-O129": {
+          "level": 2,
+          "facade": "S",
+          "template": "south_roundel",
+          "triangles": 3448,
+          "halfSpan_in": 49.856,
+          "fullWidth_m": 2.5327,
+          "projection_mm": 182.88,
+          "wallSeatingGap_mm": 0.0,
+          "wallInteriorPenetration_mm": 0.0,
+          "symmetryErr_mm": 0.0,
+          "worldZRange_m": [
+            6.6246,
+            9.637
+          ],
+          "aboveHead_in": 86.6,
+          "roofOrEaveClearance_mm": 3490.39,
+          "southQuatrefoilClearance_mm": 2142.98
+        }
+      }
+    },
+    {
+      "id": "REG-DELTA",
+      "name": "06C west porch delta ranges preserved with zero overlap",
+      "status": "PASS",
+      "details": {
+        "deltaKeys": [
+          "0/ornament/trim",
+          "0/ornament/arch",
+          "1/ornament/trim",
+          "1/ornament/arch"
+        ]
+      }
+    }
+  ]
+}
