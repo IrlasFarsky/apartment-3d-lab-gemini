@@ -1,0 +1,122 @@
+{
+  "stage": "SINGER-06F-R3-GEMINI",
+  "overall_status": "PASS",
+  "passed": 20,
+  "total": 20,
+  "central_axis_elements_m": {
+    "apex_R05_R06": 14.2875,
+    "W-Q_reveal": 14.2875,
+    "W-1_reveal": 14.2875,
+    "2-O112_glass": 14.2875,
+    "2-O112_wood": 14.2875,
+    "2-O112_trim": 14.2875,
+    "2-O112_wall_splay": 14.2875,
+    "bay_glass": 14.2875,
+    "bay_wall": 14.2875,
+    "bay_floor_slab": 14.2875,
+    "bay_roof_W1_W5": 14.2875,
+    "bay_trim_0_4": 14.2875
+  },
+  "checks": [
+    {
+      "check": "unified_central_axis_14.2875m",
+      "pass": true,
+      "detail": "max deviation = 0.0000 mm across 12 elements"
+    },
+    {
+      "check": "window_1-O040_X",
+      "pass": true,
+      "detail": "cx=11.84910m (exp 11.84910m), width=914.40mm"
+    },
+    {
+      "check": "window_1-O044_X",
+      "pass": true,
+      "detail": "cx=16.72590m (exp 16.72590m), width=914.40mm"
+    },
+    {
+      "check": "window_2-O109_X",
+      "pass": true,
+      "detail": "cx=11.84910m (exp 11.84910m), width=914.40mm"
+    },
+    {
+      "check": "window_2-O112_X",
+      "pass": true,
+      "detail": "cx=14.28750m (exp 14.28750m), width=914.40mm"
+    },
+    {
+      "check": "window_2-O115_X",
+      "pass": true,
+      "detail": "cx=16.72590m (exp 16.72590m), width=914.40mm"
+    },
+    {
+      "check": "triplet_historical_spacing_2438.4mm",
+      "pass": true,
+      "detail": "left=2438.40mm, right=2438.40mm, asym=0.0000mm"
+    },
+    {
+      "check": "corner_symmetry_1816.1mm",
+      "pass": true,
+      "detail": "north=1816.10mm, south=1816.10mm, asym=0.0000mm"
+    },
+    {
+      "check": "vertical_alignment_L1_L2",
+      "pass": true,
+      "detail": "North d=0.000mm, South d=0.000mm"
+    },
+    {
+      "check": "atomic_metadata_sync",
+      "pass": true,
+      "detail": "max drift across all 36 windows = 0.00000 mm (was 12.70 mm in 04B)"
+    },
+    {
+      "check": "bay_roof_symmetry_and_trim_clearance",
+      "pass": true,
+      "detail": "bay roof X=[12.8397,15.7353], gaps to L1 trims: N=457.20mm, S=457.20mm"
+    },
+    {
+      "check": "unchanged_0/inner/plaster",
+      "pass": true,
+      "detail": "exact triangle-set match (428 tris)"
+    },
+    {
+      "check": "unchanged_1/inner/plaster",
+      "pass": true,
+      "detail": "exact triangle-set match (384 tris)"
+    },
+    {
+      "check": "unchanged_0/stack/brick",
+      "pass": true,
+      "detail": "exact triangle-set match (220 tris)"
+    },
+    {
+      "check": "unchanged_1/stack/brick",
+      "pass": true,
+      "detail": "exact triangle-set match (220 tris)"
+    },
+    {
+      "check": "unchanged_0/stair/tread",
+      "pass": true,
+      "detail": "exact triangle-set match (552 tris)"
+    },
+    {
+      "check": "unchanged_1/deck/floor",
+      "pass": true,
+      "detail": "exact triangle-set match (716 tris)"
+    },
+    {
+      "check": "delta_json_ARCH005_indices_identical",
+      "pass": true,
+      "detail": "all 14 cut ranges match 04B/06F coordinates identically"
+    },
+    {
+      "check": "attic_WQ_W1_ARCH005_ARCH006_preserved",
+      "pass": true,
+      "detail": "44 mesh groups + 1116 bars identical byte-for-byte to 06F-GEMINI"
+    },
+    {
+      "check": "bay_roof_replace_catalog",
+      "pass": true,
+      "detail": "replace = ['J1', 'J2', 'R03', 'R04', 'R05', 'R07', 'R09', 'R10', 'R11', 'W1', 'W2', 'W3', 'W4', 'W5']"
+    }
+  ]
+}

@@ -1,0 +1,2365 @@
+{
+ "units": "inches except xyz_m, Y up. Sheet boxes at width 1600",
+ "profiles": {
+  "twin": [
+   "1-O008",
+   "1-O012",
+   "2-O077",
+   "2-O081"
+  ],
+  "fourLights": [
+   "1-O001",
+   "1-O016",
+   "2-O070",
+   "2-O085"
+  ],
+  "rect": [
+   "1-O023",
+   "2-O092"
+  ],
+  "plain": [
+   "1-O027",
+   "1-O033",
+   "1-O036",
+   "2-O096",
+   "2-O099",
+   "2-O102",
+   "2-O105"
+  ],
+  "arch": [
+   "1-O040",
+   "1-O044",
+   "1-O048",
+   "1-O051",
+   "2-O073",
+   "2-O109",
+   "2-O112",
+   "2-O115",
+   "2-O119",
+   "2-O122",
+   "2-O125"
+  ],
+  "bay": [
+   "1-S01",
+   "1-S11",
+   "1-S21",
+   "1-W01",
+   "1-W11",
+   "1-W21"
+  ],
+  "small": [
+   "2-O088"
+  ],
+  "paired": [
+   "2-O129"
+  ]
+ },
+ "windows": [
+  {
+   "level": 1,
+   "sheet": 6,
+   "center": [
+    526.0,
+    -32.0
+   ],
+   "width": 66,
+   "sill": 35.343283582089555,
+   "head": 120.83582089552239,
+   "type": "paired",
+   "id": "1-O008",
+   "wallId": "W01",
+   "along": 130,
+   "wallStart": [
+    396,
+    -32
+   ],
+   "wallEnd": [
+    656.0,
+    -32.0
+   ],
+   "depth": 24,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "E",
+   "xyz_m": [
+    13.3604,
+    0.897719,
+    -0.8128
+   ],
+   "height": 85.49253731343283,
+   "frameDepth": 12,
+   "splayFrom": 18.5,
+   "flare": 6,
+   "profile": "twin",
+   "decoration": "cap",
+   "plan": [
+    1,
+    [
+     817,
+     187,
+     886,
+     213
+    ]
+   ],
+   "elevation": [
+    6,
+    [
+     687,
+     781,
+     744,
+     875
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 6,
+   "center": [
+    764.0,
+    0.0
+   ],
+   "width": 66,
+   "sill": 35.343283582089555,
+   "head": 120.83582089552239,
+   "type": "paired",
+   "id": "1-O012",
+   "wallId": "W02",
+   "along": 132,
+   "wallStart": [
+    632,
+    0
+   ],
+   "wallEnd": [
+    896.0,
+    0.0
+   ],
+   "depth": 24,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "E",
+   "xyz_m": [
+    19.4056,
+    0.897719,
+    0.0
+   ],
+   "height": 85.49253731343283,
+   "frameDepth": 12,
+   "splayFrom": 18.5,
+   "flare": 6,
+   "profile": "twin",
+   "decoration": "cap",
+   "plan": [
+    1,
+    [
+     1049,
+     222,
+     1117,
+     248
+    ]
+   ],
+   "elevation": [
+    6,
+    [
+     438,
+     788,
+     501,
+     875
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 6,
+   "center": [
+    216.0,
+    90.0
+   ],
+   "width": 66,
+   "sill": 36.29850746268657,
+   "head": 116.53731343283583,
+   "type": "paired",
+   "id": "1-O001",
+   "wallId": "W03",
+   "along": 126,
+   "wallStart": [
+    90,
+    90
+   ],
+   "wallEnd": [
+    420.0,
+    90.0
+   ],
+   "depth": 24,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "E",
+   "xyz_m": [
+    5.4864,
+    0.921982,
+    2.286
+   ],
+   "height": 80.23880597014926,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "fourLights",
+   "decoration": "arch",
+   "plan": [
+    1,
+    [
+     503,
+     313,
+     573,
+     338
+    ]
+   ],
+   "elevation": [
+    6,
+    [
+     1037,
+     790,
+     1101,
+     874
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 5,
+   "center": [
+    90.0,
+    216.0
+   ],
+   "width": 66,
+   "sill": 39.0,
+   "head": 118.85714285714285,
+   "type": "paired",
+   "id": "1-O016",
+   "wallId": "W04",
+   "along": 102,
+   "wallStart": [
+    90,
+    114
+   ],
+   "wallEnd": [
+    90.0,
+    402.0
+   ],
+   "depth": 24,
+   "normal": [
+    1.0,
+    -0.0
+   ],
+   "facade": "N",
+   "xyz_m": [
+    2.286,
+    0.9906,
+    5.4864
+   ],
+   "height": 79.85714285714285,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "fourLights",
+   "decoration": "arch",
+   "plan": [
+    1,
+    [
+     408,
+     407,
+     433,
+     475
+    ]
+   ],
+   "elevation": [
+    5,
+    [
+     630,
+     784,
+     699,
+     870
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 5,
+   "center": [
+    0.0,
+    522.0
+   ],
+   "width": 36,
+   "sill": 37.14285714285714,
+   "head": 122.57142857142857,
+   "type": "rect",
+   "id": "1-O023",
+   "wallId": "W05",
+   "along": 120,
+   "wallStart": [
+    0,
+    402
+   ],
+   "wallEnd": [
+    0.0,
+    618.0
+   ],
+   "depth": 24,
+   "normal": [
+    1.0,
+    -0.0
+   ],
+   "facade": "N",
+   "xyz_m": [
+    0.0,
+    0.943429,
+    13.2588
+   ],
+   "height": 85.42857142857143,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "rect",
+   "decoration": "flat",
+   "plan": [
+    1,
+    [
+     314,
+     746,
+     340,
+     783
+    ]
+   ],
+   "elevation": [
+    5,
+    [
+     976,
+     781,
+     1019,
+     874
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    80.0,
+    642.0
+   ],
+   "width": 36,
+   "sill": 41.56202804746494,
+   "head": 129.51887810140238,
+   "type": "plain",
+   "id": "1-O027",
+   "wallId": "W06",
+   "along": 80,
+   "wallStart": [
+    0,
+    642
+   ],
+   "wallEnd": [
+    395.0,
+    642.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    2.032,
+    1.055676,
+    16.3068
+   ],
+   "height": 87.95685005393744,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "plain",
+   "decoration": "flat",
+   "plan": [
+    1,
+    [
+     369,
+     866,
+     407,
+     891
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     393,
+     809,
+     440,
+     900
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    260.0,
+    642.0
+   ],
+   "width": 36,
+   "sill": 41.56202804746494,
+   "head": 129.51887810140238,
+   "type": "plain",
+   "id": "1-O033",
+   "wallId": "W06",
+   "along": 260,
+   "wallStart": [
+    0,
+    642
+   ],
+   "wallEnd": [
+    395.0,
+    642.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    6.604,
+    1.055676,
+    16.3068
+   ],
+   "height": 87.95685005393744,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "plain",
+   "decoration": "flat",
+   "plan": [
+    1,
+    [
+     567,
+     866,
+     605,
+     891
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     596,
+     809,
+     641,
+     900
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    347.0,
+    642.0
+   ],
+   "width": 36,
+   "sill": 41.56202804746494,
+   "head": 129.51887810140238,
+   "type": "plain",
+   "id": "1-O036",
+   "wallId": "W06",
+   "along": 347,
+   "wallStart": [
+    0,
+    642
+   ],
+   "wallEnd": [
+    395.0,
+    642.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    8.8138,
+    1.055676,
+    16.3068
+   ],
+   "height": 87.95685005393744,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "plain",
+   "decoration": "flat",
+   "plan": [
+    1,
+    [
+     657,
+     866,
+     695,
+     891
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     694,
+     809,
+     741,
+     900
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    466.5,
+    715.0
+   ],
+   "width": 36,
+   "sill": 41.56202804746494,
+   "head": 128.55231930960085,
+   "type": "arch",
+   "id": "1-O040",
+   "wallId": "W07",
+   "along": 71.5,
+   "wallStart": [
+    395,
+    715
+   ],
+   "wallEnd": [
+    535.5,
+    715.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    11.8491,
+    1.055676,
+    18.161
+   ],
+   "height": 86.99029126213591,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    1,
+    [
+     780,
+     933,
+     818,
+     958
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     802,
+     810,
+     846,
+     900
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    658.5,
+    715.0
+   ],
+   "width": 36,
+   "sill": 41.56202804746494,
+   "head": 128.55231930960085,
+   "type": "arch",
+   "id": "1-O044",
+   "wallId": "W08",
+   "along": 69.0,
+   "wallStart": [
+    589.5,
+    715
+   ],
+   "wallEnd": [
+    730.0,
+    715.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    16.7259,
+    1.055676,
+    18.161
+   ],
+   "height": 86.99029126213591,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    1,
+    [
+     984,
+     933,
+     1020,
+     958
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     1017,
+     810,
+     1065,
+     900
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 4,
+   "center": [
+    730.0,
+    506.0
+   ],
+   "width": 42,
+   "sill": 41.82993197278912,
+   "head": 133.2721088435374,
+   "type": "arch",
+   "id": "1-O048",
+   "wallId": "W09",
+   "along": 96,
+   "wallStart": [
+    730,
+    410
+   ],
+   "wallEnd": [
+    730.0,
+    691.0
+   ],
+   "depth": 24,
+   "normal": [
+    -1.0,
+    0.0
+   ],
+   "facade": "S",
+   "xyz_m": [
+    18.542,
+    1.06248,
+    12.8524
+   ],
+   "height": 91.44217687074828,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    1,
+    [
+     1048,
+     716,
+     1074,
+     758
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     573,
+     807,
+     615,
+     901
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 4,
+   "center": [
+    730.0,
+    645.0
+   ],
+   "width": 42,
+   "sill": 41.82993197278912,
+   "head": 133.2721088435374,
+   "type": "arch",
+   "id": "1-O051",
+   "wallId": "W09",
+   "along": 235,
+   "wallStart": [
+    730,
+    410
+   ],
+   "wallEnd": [
+    730.0,
+    691.0
+   ],
+   "depth": 24,
+   "normal": [
+    -1.0,
+    0.0
+   ],
+   "facade": "S",
+   "xyz_m": [
+    18.542,
+    1.06248,
+    16.383
+   ],
+   "height": 91.44217687074828,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    1,
+    [
+     1048,
+     851,
+     1074,
+     894
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     449,
+     807,
+     491,
+     901
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 4,
+   "center": [
+    927.0,
+    127.0
+   ],
+   "width": 30,
+   "sill": 38.91156462585034,
+   "head": 126.4625850340136,
+   "type": "bay",
+   "id": "1-S01",
+   "wallId": "W10",
+   "along": 23.021728866442675,
+   "wallStart": [
+    914,
+    108
+   ],
+   "wallEnd": [
+    940.0,
+    146.0
+   ],
+   "depth": 12,
+   "normal": [
+    -0.8253072612498318,
+    0.5646839155919902
+   ],
+   "facade": "S",
+   "xyz_m": [
+    23.5458,
+    0.988354,
+    3.2258
+   ],
+   "height": 87.55102040816325,
+   "frameDepth": 5.28,
+   "splayFrom": 12,
+   "flare": 0,
+   "profile": "bay",
+   "decoration": "bayBand",
+   "plan": [
+    1,
+    [
+     1237.23,
+     348.36,
+     1262.36,
+     379.52
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     974,
+     814,
+     1002,
+     904
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 4,
+   "center": [
+    940.0,
+    162.0
+   ],
+   "width": 24,
+   "sill": 38.91156462585034,
+   "head": 126.4625850340136,
+   "type": "bay",
+   "id": "1-S11",
+   "wallId": "W11",
+   "along": 16.0,
+   "wallStart": [
+    940,
+    146
+   ],
+   "wallEnd": [
+    940.0,
+    178.0
+   ],
+   "depth": 12,
+   "normal": [
+    -1.0,
+    0.0
+   ],
+   "facade": "S",
+   "xyz_m": [
+    23.876,
+    0.988354,
+    4.1148
+   ],
+   "height": 87.55102040816325,
+   "frameDepth": 5.28,
+   "splayFrom": 12,
+   "flare": 0,
+   "profile": "bay",
+   "decoration": "bayBand",
+   "plan": [
+    1,
+    [
+     1251.0,
+     385.86,
+     1266.0,
+     412.21
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     916,
+     814,
+     944,
+     904
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 4,
+   "center": [
+    927.0,
+    197.0
+   ],
+   "width": 30,
+   "sill": 38.91156462585034,
+   "head": 126.4625850340136,
+   "type": "bay",
+   "id": "1-S21",
+   "wallId": "W12",
+   "along": 23.021728866442675,
+   "wallStart": [
+    940,
+    178
+   ],
+   "wallEnd": [
+    914.0,
+    216.0
+   ],
+   "depth": 12,
+   "normal": [
+    -0.8253072612498318,
+    -0.5646839155919902
+   ],
+   "facade": "S",
+   "xyz_m": [
+    23.5458,
+    0.988354,
+    5.0038
+   ],
+   "height": 87.55102040816325,
+   "frameDepth": 5.28,
+   "splayFrom": 12,
+   "flare": 0,
+   "profile": "bay",
+   "decoration": "bayBand",
+   "plan": [
+    1,
+    [
+     1237.23,
+     419.2,
+     1262.36,
+     449.02
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     855,
+     814,
+     883,
+     904
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    530.5,
+    748.0
+   ],
+   "width": 24,
+   "sill": 40.595469255663424,
+   "head": 130.48543689320388,
+   "type": "bay",
+   "id": "1-W01",
+   "wallId": "W13",
+   "along": 19.235384061671343,
+   "wallStart": [
+    513.5,
+    739
+   ],
+   "wallEnd": [
+    547.5,
+    757.0
+   ],
+   "depth": 12,
+   "normal": [
+    -0.46788772041903276,
+    0.8837879163470619
+   ],
+   "facade": "W",
+   "xyz_m": [
+    13.4747,
+    1.031125,
+    18.9992
+   ],
+   "height": 89.88996763754045,
+   "frameDepth": 5.28,
+   "splayFrom": 12,
+   "flare": 0,
+   "profile": "bay",
+   "decoration": "bayBand",
+   "plan": [
+    1,
+    [
+     848.0,
+     981.25,
+     877.08,
+     1001.94
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     873,
+     808,
+     901,
+     901
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    562.5,
+    757.0
+   ],
+   "width": 24,
+   "sill": 40.595469255663424,
+   "head": 130.48543689320388,
+   "type": "bay",
+   "id": "1-W11",
+   "wallId": "W14",
+   "along": 15.0,
+   "wallStart": [
+    547.5,
+    757
+   ],
+   "wallEnd": [
+    577.5,
+    757.0
+   ],
+   "depth": 12,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    14.2875,
+    1.031125,
+    19.2278
+   ],
+   "height": 89.88996763754045,
+   "frameDepth": 5.28,
+   "splayFrom": 12,
+   "flare": 0,
+   "profile": "bay",
+   "decoration": "bayBand",
+   "plan": [
+    1,
+    [
+     890.24,
+     994.0,
+     914.6,
+     1007.0
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     920,
+     808,
+     948,
+     901
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 1,
+   "sheet": 3,
+   "center": [
+    594.5,
+    748.0
+   ],
+   "width": 24,
+   "sill": 40.595469255663424,
+   "head": 130.48543689320388,
+   "type": "bay",
+   "id": "1-W21",
+   "wallId": "W15",
+   "along": 19.235384061671343,
+   "wallStart": [
+    577.5,
+    757
+   ],
+   "wallEnd": [
+    611.5,
+    739.0
+   ],
+   "depth": 12,
+   "normal": [
+    0.46788772041903276,
+    0.8837879163470619
+   ],
+   "facade": "W",
+   "xyz_m": [
+    15.1003,
+    1.031125,
+    18.9992
+   ],
+   "height": 89.88996763754045,
+   "frameDepth": 5.28,
+   "splayFrom": 12,
+   "flare": 0,
+   "profile": "bay",
+   "decoration": "bayBand",
+   "plan": [
+    1,
+    [
+     925.92,
+     981.25,
+     956.0,
+     1001.94
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     963,
+     808,
+     991,
+     901
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 6,
+   "center": [
+    526.0,
+    -32.0
+   ],
+   "width": 66,
+   "sill": 33.55223880597015,
+   "head": 115.70149253731341,
+   "type": "paired",
+   "id": "2-O077",
+   "wallId": "W01",
+   "along": 130,
+   "wallStart": [
+    396,
+    -32
+   ],
+   "wallEnd": [
+    656.0,
+    -32.0
+   ],
+   "depth": 24,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "E",
+   "xyz_m": [
+    13.3604,
+    5.119427,
+    -0.8128
+   ],
+   "height": 82.14925373134326,
+   "frameDepth": 9.5,
+   "splayFrom": 16,
+   "flare": 6,
+   "profile": "twin",
+   "decoration": "gable",
+   "plan": [
+    2,
+    [
+     819,
+     187,
+     886,
+     213
+    ]
+   ],
+   "elevation": [
+    6,
+    [
+     687,
+     606,
+     746,
+     701
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 6,
+   "center": [
+    764.0,
+    0.0
+   ],
+   "width": 66,
+   "sill": 33.55223880597015,
+   "head": 115.70149253731341,
+   "type": "paired",
+   "id": "2-O081",
+   "wallId": "W02",
+   "along": 132,
+   "wallStart": [
+    632,
+    0
+   ],
+   "wallEnd": [
+    896.0,
+    0.0
+   ],
+   "depth": 24,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "E",
+   "xyz_m": [
+    19.4056,
+    5.119427,
+    0.0
+   ],
+   "height": 82.14925373134326,
+   "frameDepth": 9.5,
+   "splayFrom": 16,
+   "flare": 6,
+   "profile": "twin",
+   "decoration": "cap",
+   "plan": [
+    2,
+    [
+     1049,
+     223,
+     1118,
+     249
+    ]
+   ],
+   "elevation": [
+    6,
+    [
+     436,
+     609,
+     501,
+     701
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 6,
+   "center": [
+    216.0,
+    90.0
+   ],
+   "width": 66,
+   "sill": 34.50746268656718,
+   "head": 115.70149253731341,
+   "type": "paired",
+   "id": "2-O070",
+   "wallId": "W03",
+   "along": 126,
+   "wallStart": [
+    90,
+    90
+   ],
+   "wallEnd": [
+    420.0,
+    90.0
+   ],
+   "depth": 24,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "E",
+   "xyz_m": [
+    5.4864,
+    5.14369,
+    2.286
+   ],
+   "height": 81.19402985074623,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "fourLights",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     504,
+     312,
+     574,
+     338
+    ]
+   ],
+   "elevation": [
+    6,
+    [
+     1036,
+     615,
+     1105,
+     700
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 6,
+   "center": [
+    367.0,
+    90.0
+   ],
+   "width": 36,
+   "sill": 33.55223880597015,
+   "head": 114.74626865671644,
+   "type": "arch",
+   "id": "2-O073",
+   "wallId": "W03",
+   "along": 277,
+   "wallStart": [
+    90,
+    90
+   ],
+   "wallEnd": [
+    420.0,
+    90.0
+   ],
+   "depth": 24,
+   "normal": [
+    -0.0,
+    1.0
+   ],
+   "facade": "E",
+   "xyz_m": [
+    9.3218,
+    5.119427,
+    2.286
+   ],
+   "height": 81.19402985074629,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     670,
+     312,
+     707,
+     338
+    ]
+   ],
+   "elevation": [
+    6,
+    [
+     891,
+     616,
+     935,
+     701
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 5,
+   "center": [
+    90.0,
+    216.0
+   ],
+   "width": 66,
+   "sill": 27.928571428571388,
+   "head": 112.42857142857139,
+   "type": "paired",
+   "id": "2-O085",
+   "wallId": "W04",
+   "along": 102,
+   "wallStart": [
+    90,
+    114
+   ],
+   "wallEnd": [
+    90.0,
+    402.0
+   ],
+   "depth": 24,
+   "normal": [
+    1.0,
+    -0.0
+   ],
+   "facade": "N",
+   "xyz_m": [
+    2.286,
+    4.976586,
+    5.4864
+   ],
+   "height": 84.5,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "fourLights",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     408,
+     405,
+     433,
+     473
+    ]
+   ],
+   "elevation": [
+    5,
+    [
+     630,
+     611,
+     700,
+     701
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 5,
+   "center": [
+    90.0,
+    365.0
+   ],
+   "width": 36,
+   "sill": 27.928571428571388,
+   "head": 92.0,
+   "type": "small",
+   "id": "2-O088",
+   "wallId": "W04",
+   "along": 251,
+   "wallStart": [
+    90,
+    114
+   ],
+   "wallEnd": [
+    90.0,
+    402.0
+   ],
+   "depth": 24,
+   "normal": [
+    1.0,
+    -0.0
+   ],
+   "facade": "N",
+   "xyz_m": [
+    2.286,
+    4.976586,
+    9.271
+   ],
+   "height": 64.07142857142861,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "small",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     408,
+     582,
+     433,
+     622
+    ]
+   ],
+   "elevation": [
+    5,
+    [
+     810,
+     632,
+     856,
+     701
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 5,
+   "center": [
+    0.0,
+    522.0
+   ],
+   "width": 36,
+   "sill": 27.928571428571388,
+   "head": 115.21428571428567,
+   "type": "rect",
+   "id": "2-O092",
+   "wallId": "W05",
+   "along": 120,
+   "wallStart": [
+    0,
+    402
+   ],
+   "wallEnd": [
+    0.0,
+    618.0
+   ],
+   "depth": 24,
+   "normal": [
+    1.0,
+    -0.0
+   ],
+   "facade": "N",
+   "xyz_m": [
+    0.0,
+    4.976586,
+    13.2588
+   ],
+   "height": 87.28571428571428,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "rect",
+   "decoration": "flat",
+   "plan": [
+    2,
+    [
+     314,
+     741,
+     340,
+     780
+    ]
+   ],
+   "elevation": [
+    5,
+    [
+     977,
+     609,
+     1017,
+     701
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 3,
+   "center": [
+    80.0,
+    642.0
+   ],
+   "width": 36,
+   "sill": 37.87702265372167,
+   "head": 126.80043149946061,
+   "type": "plain",
+   "id": "2-O096",
+   "wallId": "W06",
+   "along": 80,
+   "wallStart": [
+    0,
+    642
+   ],
+   "wallEnd": [
+    395.0,
+    642.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    2.032,
+    5.229276,
+    16.3068
+   ],
+   "height": 88.92340884573895,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "plain",
+   "decoration": "flat",
+   "plan": [
+    2,
+    [
+     369,
+     864,
+     406,
+     889
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     394,
+     638,
+     440,
+     730
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 3,
+   "center": [
+    170.0,
+    642.0
+   ],
+   "width": 36,
+   "sill": 37.87702265372167,
+   "head": 126.80043149946061,
+   "type": "plain",
+   "id": "2-O099",
+   "wallId": "W06",
+   "along": 170,
+   "wallStart": [
+    0,
+    642
+   ],
+   "wallEnd": [
+    395.0,
+    642.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    4.318,
+    5.229276,
+    16.3068
+   ],
+   "height": 88.92340884573895,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "plain",
+   "decoration": "flat",
+   "plan": [
+    2,
+    [
+     470,
+     864,
+     508,
+     889
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     495,
+     638,
+     540,
+     730
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 3,
+   "center": [
+    269.0,
+    642.0
+   ],
+   "width": 36,
+   "sill": 37.87702265372167,
+   "head": 126.80043149946061,
+   "type": "plain",
+   "id": "2-O102",
+   "wallId": "W06",
+   "along": 269,
+   "wallStart": [
+    0,
+    642
+   ],
+   "wallEnd": [
+    395.0,
+    642.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    6.8326,
+    5.229276,
+    16.3068
+   ],
+   "height": 88.92340884573895,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "plain",
+   "decoration": "flat",
+   "plan": [
+    2,
+    [
+     570,
+     864,
+     607,
+     889
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     597,
+     638,
+     642,
+     730
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 3,
+   "center": [
+    356.0,
+    642.0
+   ],
+   "width": 36,
+   "sill": 37.87702265372167,
+   "head": 126.80043149946061,
+   "type": "plain",
+   "id": "2-O105",
+   "wallId": "W06",
+   "along": 356,
+   "wallStart": [
+    0,
+    642
+   ],
+   "wallEnd": [
+    395.0,
+    642.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    9.0424,
+    5.229276,
+    16.3068
+   ],
+   "height": 88.92340884573895,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "plain",
+   "decoration": "flat",
+   "plan": [
+    2,
+    [
+     670,
+     864,
+     708,
+     889
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     694,
+     638,
+     741,
+     730
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 3,
+   "center": [
+    466.5,
+    715.0
+   ],
+   "width": 36,
+   "sill": 36.910463861920164,
+   "head": 126.80043149946061,
+   "type": "arch",
+   "id": "2-O109",
+   "wallId": "W18",
+   "along": 71.5,
+   "wallStart": [
+    395,
+    715
+   ],
+   "wallEnd": [
+    730.0,
+    715.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    11.8491,
+    5.204726,
+    18.161
+   ],
+   "height": 89.88996763754045,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     778,
+     932,
+     814,
+     958
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     800,
+     638,
+     846,
+     731
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 3,
+   "center": [
+    562.5,
+    715.0
+   ],
+   "width": 36,
+   "sill": 36.910463861920164,
+   "head": 126.80043149946061,
+   "type": "arch",
+   "id": "2-O112",
+   "wallId": "W18",
+   "along": 167.5,
+   "wallStart": [
+    395,
+    715
+   ],
+   "wallEnd": [
+    730.0,
+    715.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    14.2875,
+    5.204726,
+    18.161
+   ],
+   "height": 89.88996763754045,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     880,
+     932,
+     916,
+     958
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     908,
+     638,
+     955,
+     731
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 3,
+   "center": [
+    658.5,
+    715.0
+   ],
+   "width": 36,
+   "sill": 36.910463861920164,
+   "head": 126.80043149946061,
+   "type": "arch",
+   "id": "2-O115",
+   "wallId": "W18",
+   "along": 263.5,
+   "wallStart": [
+    395,
+    715
+   ],
+   "wallEnd": [
+    730.0,
+    715.0
+   ],
+   "depth": 24,
+   "normal": [
+    0.0,
+    -1.0
+   ],
+   "facade": "W",
+   "xyz_m": [
+    16.7259,
+    5.204726,
+    18.161
+   ],
+   "height": 89.88996763754045,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     981,
+     932,
+     1018,
+     958
+    ]
+   ],
+   "elevation": [
+    3,
+    [
+     1018,
+     638,
+     1064,
+     731
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "REALIGNED_SCHEME_A_14.2875M",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 4,
+   "center": [
+    730.0,
+    373.0
+   ],
+   "width": 36,
+   "sill": 37.258503401360514,
+   "head": 124.8095238095238,
+   "type": "arch",
+   "id": "2-O119",
+   "wallId": "W19",
+   "along": 42,
+   "wallStart": [
+    730,
+    331
+   ],
+   "wallEnd": [
+    730.0,
+    691.0
+   ],
+   "depth": 24,
+   "normal": [
+    -1.0,
+    0.0
+   ],
+   "facade": "S",
+   "xyz_m": [
+    18.542,
+    5.213566,
+    9.4742
+   ],
+   "height": 87.55102040816328,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     1046,
+     592,
+     1072,
+     630
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     698,
+     644,
+     744,
+     733
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 4,
+   "center": [
+    730.0,
+    506.0
+   ],
+   "width": 42,
+   "sill": 38.23129251700681,
+   "head": 124.8095238095238,
+   "type": "arch",
+   "id": "2-O122",
+   "wallId": "W19",
+   "along": 175,
+   "wallStart": [
+    730,
+    331
+   ],
+   "wallEnd": [
+    730.0,
+    691.0
+   ],
+   "depth": 24,
+   "normal": [
+    -1.0,
+    0.0
+   ],
+   "facade": "S",
+   "xyz_m": [
+    18.542,
+    5.238275,
+    12.8524
+   ],
+   "height": 86.57823129251699,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     1046,
+     715,
+     1072,
+     758
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     573,
+     643,
+     615,
+     732
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 4,
+   "center": [
+    730.0,
+    645.0
+   ],
+   "width": 42,
+   "sill": 38.23129251700681,
+   "head": 124.8095238095238,
+   "type": "arch",
+   "id": "2-O125",
+   "wallId": "W19",
+   "along": 314,
+   "wallStart": [
+    730,
+    331
+   ],
+   "wallEnd": [
+    730.0,
+    691.0
+   ],
+   "depth": 24,
+   "normal": [
+    -1.0,
+    0.0
+   ],
+   "facade": "S",
+   "xyz_m": [
+    18.542,
+    5.238275,
+    16.383
+   ],
+   "height": 86.57823129251699,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "arch",
+   "decoration": "arch",
+   "plan": [
+    2,
+    [
+     1046,
+     850,
+     1072,
+     894
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     449,
+     643,
+     491,
+     732
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  },
+  {
+   "level": 2,
+   "sheet": 4,
+   "center": [
+    896.0,
+    162.0
+   ],
+   "width": 66,
+   "sill": 38.23129251700681,
+   "head": 124.8095238095238,
+   "type": "paired",
+   "id": "2-O129",
+   "wallId": "W20",
+   "along": 138,
+   "wallStart": [
+    896,
+    24
+   ],
+   "wallEnd": [
+    896.0,
+    331.0
+   ],
+   "depth": 24,
+   "normal": [
+    -1.0,
+    0.0
+   ],
+   "facade": "S",
+   "xyz_m": [
+    22.7584,
+    5.238275,
+    4.1148
+   ],
+   "height": 86.57823129251699,
+   "frameDepth": 10.56,
+   "splayFrom": 12,
+   "flare": 4,
+   "profile": "paired",
+   "decoration": "roundel",
+   "plan": [
+    2,
+    [
+     1194,
+     369,
+     1220,
+     435
+    ]
+   ],
+   "elevation": [
+    4,
+    [
+     899,
+     643,
+     963,
+     732
+    ]
+   ],
+   "confidence": {
+    "identity": "VERIFIED",
+    "axis": "UNRESOLVED",
+    "height": "RASTER",
+    "profile": "PARTIAL"
+   }
+  }
+ ],
+ "stage": "SINGER-06F-R3-GEMINI",
+ "west_axis_m": 14.2875
+}

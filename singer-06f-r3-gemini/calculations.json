@@ -1,0 +1,117 @@
+{
+  "stage": "SINGER-06F-R3-GEMINI",
+  "classification": "ARCH_007_R2_WEST_FACADE_REALIGNMENT + OWNER_APPROVED_DESIGN_MODIFICATION (W-1)",
+  "base_approved_version": "SINGER-06E-GEMINI (ceeeae7fd35bd230400d5b8d847faee023c8ee91)",
+  "prior_experimental_version": "SINGER-06F-GEMINI (a1950197553b7037f13c5b1ed1b4914b35c3a36d)",
+  "codex_baseline_commit": "40ef69a402f651a8fcc11f9903cbec76afc19716",
+  "scheme": "A",
+  "unified_central_axis_X_m": 14.2875,
+  "unified_central_axis_X_in": 562.5,
+  "west_wall_W18_span_X_m": [
+    10.033,
+    18.542
+  ],
+  "west_wall_W18_face_Y_m": 18.161,
+  "window_triplet_X_m": [
+    11.8491,
+    14.2875,
+    16.7259
+  ],
+  "window_triplet_X_in": [
+    466.5,
+    562.5,
+    658.5
+  ],
+  "historical_spacing_mm": 2438.4,
+  "corner_symmetry_mm": 1816.1,
+  "elements_before_after": {
+    "apex_R05_R06": {
+      "before_m": 14.2875,
+      "after_m": 14.2875,
+      "shift_mm": 0.0
+    },
+    "W-Q": {
+      "before_m": 14.2875,
+      "after_m": 14.2875,
+      "shift_mm": 0.0
+    },
+    "W-1": {
+      "before_m": 14.2875,
+      "after_m": 14.2875,
+      "shift_mm": 0.0
+    },
+    "2-O109": {
+      "before_m": 11.938,
+      "after_m": 11.8491,
+      "shift_mm": -88.9
+    },
+    "2-O112": {
+      "before_m": 14.4272,
+      "after_m": 14.2875,
+      "shift_mm": -139.7
+    },
+    "2-O115": {
+      "before_m": 16.8656,
+      "after_m": 16.7259,
+      "shift_mm": -139.7
+    },
+    "1-O040": {
+      "before_m": 11.938,
+      "after_m": 11.8491,
+      "shift_mm": -88.9
+    },
+    "1-O044": {
+      "before_m": 16.7894,
+      "after_m": 16.7259,
+      "shift_mm": -63.5
+    },
+    "bay_exterior": {
+      "before_m": 14.4018,
+      "after_m": 14.2875,
+      "shift_mm": -114.3
+    },
+    "bay_interior": {
+      "before_m": 14.351,
+      "after_m": 14.2875,
+      "shift_mm": -63.5
+    },
+    "bay_floor_slab": {
+      "before_m": 14.4018,
+      "after_m": 14.2875,
+      "shift_mm": -114.3
+    },
+    "bay_roof_W1_W5": {
+      "before_m": 14.4018,
+      "after_m": 14.2875,
+      "shift_mm": -114.3
+    },
+    "bay_trim_0_4": {
+      "before_m": 14.4018,
+      "after_m": 14.2875,
+      "shift_mm": -114.3
+    }
+  },
+  "clearances_after_mm": {
+    "north_corner_to_1O040_2O109_axis": 1816.1,
+    "south_corner_to_1O044_2O115_axis": 1816.1,
+    "L1_L2_north_wall419_to_splay": 647.7,
+    "L1_L2_splay_to_partition497": 215.9,
+    "L2_partition511_to_2O112_splay": 749.3,
+    "L1_partition511_to_bay_interior_opening": 622.3,
+    "L1_partition511_to_bay_exterior_cheek": 63.5,
+    "L1_L2_south_splay_to_wall706": 647.7,
+    "bay_inner_cheeks_north_south": [
+      254.0,
+      254.0
+    ],
+    "bay_roof_overhang_to_1O040_1O044_trim": [
+      457.2,
+      457.2
+    ],
+    "distance_to_nearest_fireplace_mm": 5816.6
+  },
+  "metadata_sync": {
+    "previous_windows_json_drift_mm": 12.7,
+    "current_drift_mm": 0.0
+  }
+}
