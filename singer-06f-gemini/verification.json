@@ -1,0 +1,91 @@
+{
+  "stage": "SINGER-06F-GEMINI",
+  "baseStage": "SINGER-06E-GEMINI",
+  "baseCommit06C": "40ef69a402f651a8fcc11f9903cbec76afc19716",
+  "baseCommit06D": "829f59106cd4ccb15282c7c3cd56f0ea524204b8",
+  "baseCommit06E": "ceeeae7fd35bd230400d5b8d847faee023c8ee91",
+  "overallStatus": "PASS",
+  "passedCount": 6,
+  "totalCount": 6,
+  "checks": [
+    {
+      "id": "BASE-01",
+      "name": "Unmodified 04B, 05B, accepted 06E-GEMINI, and 6 HABS TIFF checksums",
+      "status": "PASS",
+      "details": {
+        "06e_attic_bin_sha1": "8f646b8567b711d9b59c7d245033df9103abff13",
+        "06e_attic_json_sha1": "8b4cb33150521aa908da02a1dd0e8dd3dc2f55b0",
+        "06e_delta_sha1": "90c42ae96823e66dde4669450bf30e638880bea5",
+        "habs_tiff_verified": 6
+      }
+    },
+    {
+      "id": "ARCH-007-REMOVE",
+      "name": "Lower black circle W-R and its circular surround completely removed",
+      "status": "PASS",
+      "details": {
+        "darkMeshPresent": false,
+        "removedPolys": {
+          "reveal": 144,
+          "frame": 48,
+          "trim": 48
+        },
+        "removedBeadBars": 48
+      }
+    },
+    {
+      "id": "ARCH-007-WQ",
+      "name": "Upper quatrefoil rosette W-Q 100% byte-identical to 06E-GEMINI",
+      "status": "PASS",
+      "details": {
+        "wqBarsCount": 245
+      }
+    },
+    {
+      "id": "ARCH-007-THROUGHWALL",
+      "name": "Real through-wall opening cut in both outer and inner skins with transparent glass, full reveals, and dark-green sash",
+      "status": "PASS",
+      "details": {
+        "outerWallApertureBlockedPts": 0,
+        "innerWallApertureBlockedPts": 0,
+        "outerWallSurroundingSolid": "4/4",
+        "innerWallSurroundingSolid": "4/4",
+        "revealYRange_m": [
+          17.8816,
+          18.209
+        ],
+        "w1GlassPolys": 1,
+        "w1RevealPolys": 81,
+        "w1FramePolys": 27,
+        "w1TrimPolys": 57,
+        "w1SashBars": 40,
+        "w1BeadBars": 27,
+        "axisSymmetryErr_mm": 0.0
+      }
+    },
+    {
+      "id": "ARCH-007-CLEARANCES",
+      "name": "Clearances to W-Q rosette, attic floor, eave datum, and roof R05/R06 verified",
+      "status": "PASS",
+      "details": {
+        "openingWidth_mm": 800,
+        "openingHeight_mm": 1480,
+        "aspectRatio_HW": 1.85,
+        "sillZ_m": 9.3,
+        "headZ_m": 10.78,
+        "gapToWQ_mm": 867.55,
+        "sillAboveAtticFloor_mm": 765.6,
+        "sillCorbelAboveEave_mm": 922.4,
+        "minRoofClearance_mm": 2283.4
+      }
+    },
+    {
+      "id": "REG-06E",
+      "name": "All ARCH-005 hoods, ARCH-006 DN dormer, roofs, porch, 12 apexes, stairs, and chimneys byte-identical to 06E-GEMINI",
+      "status": "PASS",
+      "details": {
+        "preservedGroupsCount": 39
+      }
+    }
+  ]
+}
