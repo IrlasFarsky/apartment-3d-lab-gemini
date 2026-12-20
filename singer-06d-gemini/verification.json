@@ -1,0 +1,182 @@
+{
+  "stage": "SINGER-06D-GEMINI",
+  "baseStage": "SINGER-06C",
+  "baseCommit": "40ef69a402f651a8fcc11f9903cbec76afc19716",
+  "overallStatus": "PASS",
+  "passedCount": 11,
+  "totalCount": 11,
+  "checks": [
+    {
+      "id": "BASE-01",
+      "name": "Unmodified base geometry, roof, 06C, and 6 HABS TIFF checksums",
+      "status": "PASS",
+      "details": {
+        "baseBlobs": {
+          "../singer-04b/geometry.bin": "81505199ef5f0b8de590827b5bbd28c7952b4bf2",
+          "../singer-05b/roof.json": "2130a1ef924134bb3aaa40d1d48cc56fc927cef2",
+          "../singer-06c/attic.bin": "b9f4078ca838bdc84514fd013de81dce8c4fe6d2"
+        },
+        "habsTiffVerified": 6
+      }
+    },
+    {
+      "id": "ARCH-006-MATH",
+      "name": "Exact DN horizontal balance and R09 width clearance",
+      "status": "PASS",
+      "details": {
+        "oldFrontX_m": 3.61,
+        "oldCenterY_m": 9.293,
+        "oldR09Width_m": 1.191705,
+        "oldWidthDeficit_mm": 188.295,
+        "oldMinimaxCornerCutAtFixedX_mm": 121.838,
+        "exactThresholdX_m": 3.915518,
+        "exactThresholdY_m": 9.560612,
+        "newFrontX_m": 4.0,
+        "newCenterY_m": 9.55908,
+        "deltaY_mm": 266.08,
+        "deltaX_mm": 390.0,
+        "deltaZ_mm": 0.0,
+        "newR09Width_m": 1.432068,
+        "valleyMarginLeft_mm": 26.033,
+        "valleyMarginRight_mm": 26.034,
+        "normalDistToR08_base_mm": 20.149,
+        "normalDistToR10_base_mm": 21.055,
+        "normalDistToR08_eave_mm": 826.747,
+        "normalDistToR10_eave_mm": 770.249
+      }
+    },
+    {
+      "id": "ARCH-006-ROOF",
+      "name": "R08 fully restored, R09 area conserved, DN sits exclusively on R09",
+      "status": "PASS",
+      "details": {
+        "r08Restored": true,
+        "r09OriginalArea_m2": 48.48531,
+        "r09RemainingArea_m2": 41.499455,
+        "r09CutArea_m2": 6.985855,
+        "r09AreaConservationErr_m2": 7.653113698324887e-09,
+        "dnRoofPolygonCount": 2,
+        "dnOverlapR08_m2": 0.0,
+        "dnOverlapR10_m2": 0.0
+      }
+    },
+    {
+      "id": "ARCH-006-SPATIAL",
+      "name": "Full 3D spatial geometry of DN and all 7 dormers",
+      "status": "PASS",
+      "details": {
+        "baseElevationLeft_m": 9.156232,
+        "baseElevationRight_m": 9.156232,
+        "baseStep_mm": 0.0,
+        "oldBaseStep_mm": 448.919,
+        "sillBarClearance_mm": 158.71,
+        "casingClearance_mm": 148.66,
+        "beadClearance_mm": 131.26,
+        "revealClearance_mm": 129.52,
+        "frameClearance_mm": 209.2,
+        "glassClearance_mm": 287.82,
+        "passageMinHeadroom_mm": 2953.72,
+        "minCheekAndWallMarginToR08Valley_mm": 26.033,
+        "minCheekAndWallMarginToR10Valley_mm": 26.034,
+        "maxOvershootAboveDormerRoof_mm": 0.0,
+        "frontal9RayMinClearance4m_mm": 433.65,
+        "dormerPolyCount": 79,
+        "cheekPolyCount": 2,
+        "hoodPolyCount": 2,
+        "windowDimensionsPreserved": {
+          "width_m": 0.84,
+          "height_m": 1.39,
+          "sillZ_m": 9.39,
+          "eaveZ_m": 10.43,
+          "ridgeZ_m": 11.92,
+          "fullWidth_m": 1.38,
+          "wallDepth_m": 0.11
+        }
+      }
+    },
+    {
+      "id": "REG-ROOF",
+      "name": "Main roof invariants BC, dX, ridge Z, J1/J2 unchanged",
+      "status": "PASS",
+      "details": {
+        "BC_m": 1.582667,
+        "deltaX_m": 0.9271,
+        "ridgeZ_m": 13.2588,
+        "J1_deg": 72.9135,
+        "J2_deg": 71.48
+      }
+    },
+    {
+      "id": "REG-ARCH-008",
+      "name": "West porch and arcade supports preserved with zero roof overshoot",
+      "status": "PASS",
+      "details": {
+        "maxOvershoot_m": 0.0
+      }
+    },
+    {
+      "id": "REG-ARCH-009",
+      "name": "All 12 continuous mitred gable and dormer apexes verified",
+      "status": "PASS",
+      "details": {
+        "apexCount": 12
+      }
+    },
+    {
+      "id": "REG-ARCH-004",
+      "name": "All gable wall contacts within 0.002 mm",
+      "status": "PASS",
+      "details": {
+        "wallPolygons": 705,
+        "maxWallOvershoot_m": 1e-08
+      }
+    },
+    {
+      "id": "REG-ARCH-010",
+      "name": "Chimney pots K1-K4 preserved",
+      "status": "PASS",
+      "details": {
+        "K1": [
+          35.28,
+          3.28
+        ],
+        "K2": [
+          47.04,
+          15.04
+        ],
+        "K3": [
+          47.46,
+          15.46
+        ],
+        "K4": [
+          46.2,
+          14.2
+        ]
+      }
+    },
+    {
+      "id": "REG-STAIR",
+      "name": "Service staircase headroom preserved",
+      "status": "PASS",
+      "details": {
+        "minRunHeadroom_m": 1.9776,
+        "landingHeadroom_m": 1.8325
+      }
+    },
+    {
+      "id": "REG-DORMERS",
+      "name": "Other 6 dormers DW1/DW2/DS1/DS2/DE1/DE2 identical to 06C",
+      "status": "PASS",
+      "details": {
+        "verifiedDormers": [
+          "DW1",
+          "DW2",
+          "DS1",
+          "DS2",
+          "DE1",
+          "DE2"
+        ]
+      }
+    }
+  ]
+}
