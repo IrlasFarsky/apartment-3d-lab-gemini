@@ -1,0 +1,1283 @@
+{
+  "stage": "SINGER-06G-GEMINI",
+  "baseStage": "SINGER-06E-GEMINI",
+  "baseCommit": "40ef69a402f651a8fcc11f9903cbec76afc19716",
+  "source": "a8cfe9c421d1c4e4ed5e667afe5fa225b30d233e",
+  "dnRelocation": {
+    "oldCenterY_m": 9.293,
+    "oldFrontX_m": 3.61,
+    "newCenterY_m": 9.55908,
+    "newFrontX_m": 4.0,
+    "deltaY_mm": 266.08,
+    "deltaX_mm": 390.0,
+    "deltaZ_mm": 0.0,
+    "r08Restored": true
+  },
+  "datum": [
+    0,
+    4.2672,
+    8.2296,
+    8.5344,
+    13.2588
+  ],
+  "wall": [
+    [
+      2.286,
+      2.286
+    ],
+    [
+      10.0584,
+      2.286
+    ],
+    [
+      10.0584,
+      -0.8128
+    ],
+    [
+      16.6624,
+      -0.8128
+    ],
+    [
+      16.6624,
+      0.0
+    ],
+    [
+      22.7584,
+      0.0
+    ],
+    [
+      22.7584,
+      8.4074
+    ],
+    [
+      18.542,
+      8.4074
+    ],
+    [
+      18.542,
+      18.161
+    ],
+    [
+      10.033,
+      18.161
+    ],
+    [
+      10.033,
+      16.3068
+    ],
+    [
+      0.0,
+      16.3068
+    ],
+    [
+      0.0,
+      10.2108
+    ],
+    [
+      2.286,
+      10.2108
+    ]
+  ],
+  "inner": [
+    [
+      2.5654,
+      2.5654
+    ],
+    [
+      10.3378,
+      2.5654
+    ],
+    [
+      10.3378,
+      -0.5334
+    ],
+    [
+      16.383,
+      -0.5334
+    ],
+    [
+      16.383,
+      0.2794
+    ],
+    [
+      22.479,
+      0.2794
+    ],
+    [
+      22.479,
+      8.128
+    ],
+    [
+      18.2626,
+      8.128
+    ],
+    [
+      18.2626,
+      17.8816
+    ],
+    [
+      10.3124,
+      17.8816
+    ],
+    [
+      10.3124,
+      16.0274
+    ],
+    [
+      0.2794,
+      16.0274
+    ],
+    [
+      0.2794,
+      10.4902
+    ],
+    [
+      2.5654,
+      10.4902
+    ]
+  ],
+  "gables": [
+    {
+      "id": "W",
+      "sheet": 3,
+      "axis": 14.2875,
+      "face": 18.161,
+      "thickness": 0.2794,
+      "top": 13.2588,
+      "windows": 2,
+      "status": "DERIVED",
+      "depth": "INFERRED"
+    },
+    {
+      "id": "S",
+      "sheet": 4,
+      "axis": 4.2037,
+      "face": 22.7584,
+      "thickness": 0.2794,
+      "top": 13.2588,
+      "windows": 1,
+      "status": "DERIVED",
+      "depth": "INFERRED"
+    },
+    {
+      "id": "NE",
+      "sheet": 5,
+      "axis": 5.4864,
+      "face": 2.286,
+      "thickness": 0.2794,
+      "top": 13.2588,
+      "windows": 1,
+      "status": "DERIVED",
+      "depth": "INFERRED"
+    },
+    {
+      "id": "NW",
+      "sheet": 5,
+      "axis": 13.2588,
+      "face": 0,
+      "thickness": 0.2794,
+      "top": 13.2588,
+      "windows": 1,
+      "status": "DERIVED",
+      "depth": "INFERRED"
+    },
+    {
+      "id": "E",
+      "sheet": 6,
+      "axis": 13.3604,
+      "face": -0.8128,
+      "thickness": 0.2794,
+      "top": 13.2588,
+      "windows": 0,
+      "status": "DERIVED",
+      "depth": "INFERRED"
+    }
+  ],
+  "windows": [
+    {
+      "id": "W-Q",
+      "side": "W",
+      "xyz": [
+        14.2875,
+        18.161,
+        11.86
+      ],
+      "width": 0.846,
+      "height": 0.846,
+      "head": "circle",
+      "reveal": 0.2794,
+      "setback": 0.067,
+      "frame": "rebate and raised surround",
+      "pattern": "quatrefoil",
+      "sheet": 3,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "W-1",
+      "side": "W",
+      "xyz": [
+        14.2875,
+        18.161,
+        9.3
+      ],
+      "width": 0.8,
+      "height": 1.48,
+      "head": "lancet",
+      "reveal": 0.2794,
+      "setback": 0.067,
+      "frame": "rebate, raised surround and stepped corbelled sill",
+      "pattern": "diamond",
+      "sheet": 3,
+      "status": "OWNER_APPROVED_DESIGN_MODIFICATION",
+      "evidence": "Owner selected Variant A for ARCH-007: pointed Gothic through-wall window replacing W-R black circle; W-Q preserved unchanged"
+    },
+    {
+      "id": "S-Q",
+      "side": "S",
+      "xyz": [
+        22.7584,
+        4.2037,
+        11.86
+      ],
+      "width": 0.846,
+      "height": 0.846,
+      "head": "circle",
+      "reveal": 0.2794,
+      "setback": 0.067,
+      "frame": "rebate and raised surround",
+      "pattern": "quatrefoil",
+      "sheet": 4,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "NE-1",
+      "side": "NE",
+      "xyz": [
+        2.286,
+        5.4864,
+        9.66
+      ],
+      "width": 0.934,
+      "height": 1.46,
+      "head": "segment",
+      "reveal": 0.2794,
+      "setback": 0.067,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 5,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "NW-1",
+      "side": "NW",
+      "xyz": [
+        0,
+        13.2588,
+        9.66
+      ],
+      "width": 0.934,
+      "height": 1.46,
+      "head": "segment",
+      "reveal": 0.2794,
+      "setback": 0.067,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 5,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DW1",
+      "side": "DW1",
+      "xyz": [
+        3.17,
+        16.28,
+        9.31
+      ],
+      "width": 0.796,
+      "height": 1.415,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 3,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DW2",
+      "side": "DW2",
+      "xyz": [
+        8.15,
+        16.28,
+        9.31
+      ],
+      "width": 0.796,
+      "height": 1.415,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 3,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DS1",
+      "side": "DS1",
+      "xyz": [
+        18.28,
+        14.455,
+        9.16
+      ],
+      "width": 0.796,
+      "height": 1.51,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 4,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DS2",
+      "side": "DS2",
+      "xyz": [
+        18.28,
+        9.439,
+        9.16
+      ],
+      "width": 0.796,
+      "height": 1.51,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 4,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DN",
+      "side": "DN",
+      "xyz": [
+        4.0,
+        9.55908,
+        9.39
+      ],
+      "width": 0.84,
+      "height": 1.39,
+      "head": "segment",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 5,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DE1a",
+      "side": "DE1",
+      "xyz": [
+        20.045,
+        0.075,
+        9.34
+      ],
+      "width": 0.518,
+      "height": 1.66,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 6,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DE1b",
+      "side": "DE1",
+      "xyz": [
+        20.665,
+        0.075,
+        9.34
+      ],
+      "width": 0.518,
+      "height": 1.66,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 6,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DE2a",
+      "side": "DE2",
+      "xyz": [
+        5.44,
+        2.35,
+        9.34
+      ],
+      "width": 0.518,
+      "height": 1.66,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 6,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    },
+    {
+      "id": "DE2b",
+      "side": "DE2",
+      "xyz": [
+        6.06,
+        2.35,
+        9.34
+      ],
+      "width": 0.518,
+      "height": 1.66,
+      "head": "lancet",
+      "reveal": 0.11,
+      "setback": 0.0616,
+      "frame": "rebate and raised surround",
+      "pattern": "diamond",
+      "sheet": 6,
+      "status": "INFERRED",
+      "evidence": "DOCUMENTED silhouette; DERIVED local scale; glazing and depth INFERRED"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "K1",
+      "base": [
+        12.3952,
+        5.08,
+        14.224,
+        5.4864
+      ],
+      "shaft": [
+        13.104,
+        5.08,
+        14.224,
+        5.4864
+      ],
+      "head": 14.266,
+      "pots": 4,
+      "refs": [
+        3,
+        5,
+        6
+      ],
+      "status": "INFERRED",
+      "route": "UNRESOLVED",
+      "fireplaces": [
+        1
+      ],
+      "cuts": [
+        [
+          "R07",
+          0.3782973
+        ],
+        [
+          "J1",
+          0.04020078
+        ],
+        [
+          "J2",
+          0.03666991
+        ]
+      ],
+      "exit": [
+        12.701765,
+        13.2588
+      ]
+    },
+    {
+      "id": "K2",
+      "base": [
+        16.3068,
+        3.3528,
+        16.6624,
+        5.2324
+      ],
+      "shaft": [
+        16.3068,
+        3.73,
+        16.6624,
+        4.85
+      ],
+      "head": 14.43,
+      "pots": 3,
+      "refs": [
+        4,
+        5
+      ],
+      "status": "INFERRED",
+      "route": "UNRESOLVED",
+      "fireplaces": [
+        2
+      ],
+      "cuts": [
+        [
+          "R03",
+          0.16844772
+        ],
+        [
+          "R04",
+          0.22982428
+        ]
+      ],
+      "exit": [
+        12.58351029,
+        13.2588
+      ]
+    },
+    {
+      "id": "K3",
+      "base": [
+        14.4272,
+        11.2522,
+        16.256,
+        11.7348
+      ],
+      "shaft": [
+        14.4272,
+        11.2522,
+        15.5572,
+        11.7348
+      ],
+      "head": 14.36,
+      "pots": 3,
+      "refs": [
+        3,
+        4
+      ],
+      "status": "INFERRED",
+      "route": "UNRESOLVED",
+      "fireplaces": [
+        3
+      ],
+      "cuts": [
+        [
+          "R05",
+          0.545338
+        ]
+      ],
+      "exit": [
+        11.85976116,
+        13.10486937
+      ]
+    },
+    {
+      "id": "K4",
+      "base": [
+        4.6736,
+        12.4714,
+        5.969,
+        14.6812
+      ],
+      "shaft": [
+        4.77,
+        12.7588,
+        5.87,
+        13.7588
+      ],
+      "head": 14.19,
+      "pots": 3,
+      "refs": [
+        3,
+        5,
+        6
+      ],
+      "status": "INFERRED",
+      "route": "UNRESOLVED",
+      "fireplaces": [
+        4,
+        5
+      ],
+      "cuts": [
+        [
+          "R10",
+          0.55
+        ],
+        [
+          "R11",
+          0.55
+        ]
+      ],
+      "exit": [
+        12.5713,
+        13.2588
+      ]
+    }
+  ],
+  "dormers": [
+    [
+      "DW1",
+      0,
+      3.17,
+      16.28,
+      -1,
+      0.61,
+      10.43,
+      11.44,
+      3,
+      467
+    ],
+    [
+      "DW2",
+      0,
+      8.15,
+      16.28,
+      -1,
+      0.61,
+      10.43,
+      11.44,
+      3,
+      670
+    ],
+    [
+      "DS1",
+      1,
+      14.455,
+      18.28,
+      -1,
+      0.625,
+      10.44,
+      11.47,
+      4,
+      518
+    ],
+    [
+      "DS2",
+      1,
+      9.439,
+      18.28,
+      -1,
+      0.625,
+      10.44,
+      11.47,
+      4,
+      721
+    ],
+    [
+      "DN",
+      1,
+      9.55908,
+      4.0,
+      1,
+      0.69,
+      10.43,
+      11.92,
+      5,
+      832
+    ],
+    [
+      "DE1",
+      0,
+      20.355,
+      0.075,
+      1,
+      0.776,
+      10.61,
+      12.1,
+      6,
+      470
+    ],
+    [
+      "DE2",
+      0,
+      5.75,
+      2.35,
+      1,
+      0.776,
+      10.61,
+      12.1,
+      6,
+      1072
+    ]
+  ],
+  "opening": [
+    4.064,
+    8.3312,
+    7.0358,
+    9.3472
+  ],
+  "rise": 0.2667,
+  "steps": [
+    {
+      "path": [
+        [
+          3.9878,
+          9.3472
+        ],
+        [
+          3.9878,
+          10.4394
+        ],
+        [
+          3.81694228,
+          10.42595321
+        ],
+        [
+          3.65029164,
+          10.38594393
+        ]
+      ],
+      "h": 4.5339,
+      "riseIndex": 1
+    },
+    {
+      "path": [
+        [
+          3.9878,
+          9.3472
+        ],
+        [
+          3.65029164,
+          10.38594393
+        ],
+        [
+          3.49195158,
+          10.32035733
+        ],
+        [
+          3.34582095,
+          10.23080836
+        ]
+      ],
+      "h": 4.8006,
+      "riseIndex": 2
+    },
+    {
+      "path": [
+        [
+          3.9878,
+          9.3472
+        ],
+        [
+          3.34582095,
+          10.23080836
+        ],
+        [
+          3.21549797,
+          10.11950203
+        ],
+        [
+          3.10419164,
+          9.98917905
+        ]
+      ],
+      "h": 5.0673,
+      "riseIndex": 3
+    },
+    {
+      "path": [
+        [
+          3.9878,
+          9.3472
+        ],
+        [
+          3.10419164,
+          9.98917905
+        ],
+        [
+          3.01464267,
+          9.84304842
+        ],
+        [
+          2.94905607,
+          9.68470836
+        ]
+      ],
+      "h": 5.334,
+      "riseIndex": 4
+    },
+    {
+      "path": [
+        [
+          3.9878,
+          9.3472
+        ],
+        [
+          2.94905607,
+          9.68470836
+        ],
+        [
+          2.90904679,
+          9.51805772
+        ],
+        [
+          2.8956,
+          9.3472
+        ]
+      ],
+      "h": 5.6007,
+      "riseIndex": 5
+    },
+    {
+      "path": [
+        [
+          2.8956,
+          8.3312
+        ],
+        [
+          3.9878,
+          8.3312
+        ],
+        [
+          3.9878,
+          9.3472
+        ],
+        [
+          2.8956,
+          9.3472
+        ]
+      ],
+      "h": 5.6007,
+      "riseIndex": 5
+    },
+    {
+      "path": [
+        [
+          3.9878,
+          8.3312
+        ],
+        [
+          4.2926,
+          8.3312
+        ],
+        [
+          4.2926,
+          9.3472
+        ],
+        [
+          3.9878,
+          9.3472
+        ]
+      ],
+      "h": 5.8674,
+      "riseIndex": 6
+    },
+    {
+      "path": [
+        [
+          4.2926,
+          8.3312
+        ],
+        [
+          4.5974,
+          8.3312
+        ],
+        [
+          4.5974,
+          9.3472
+        ],
+        [
+          4.2926,
+          9.3472
+        ]
+      ],
+      "h": 6.1341,
+      "riseIndex": 7
+    },
+    {
+      "path": [
+        [
+          4.5974,
+          8.3312
+        ],
+        [
+          4.9022,
+          8.3312
+        ],
+        [
+          4.9022,
+          9.3472
+        ],
+        [
+          4.5974,
+          9.3472
+        ]
+      ],
+      "h": 6.4008,
+      "riseIndex": 8
+    },
+    {
+      "path": [
+        [
+          4.9022,
+          8.3312
+        ],
+        [
+          5.207,
+          8.3312
+        ],
+        [
+          5.207,
+          9.3472
+        ],
+        [
+          4.9022,
+          9.3472
+        ]
+      ],
+      "h": 6.6675,
+      "riseIndex": 9
+    },
+    {
+      "path": [
+        [
+          5.207,
+          8.3312
+        ],
+        [
+          5.5118,
+          8.3312
+        ],
+        [
+          5.5118,
+          9.3472
+        ],
+        [
+          5.207,
+          9.3472
+        ]
+      ],
+      "h": 6.9342,
+      "riseIndex": 10
+    },
+    {
+      "path": [
+        [
+          5.5118,
+          8.3312
+        ],
+        [
+          5.8166,
+          8.3312
+        ],
+        [
+          5.8166,
+          9.3472
+        ],
+        [
+          5.5118,
+          9.3472
+        ]
+      ],
+      "h": 7.2009,
+      "riseIndex": 11
+    },
+    {
+      "path": [
+        [
+          5.8166,
+          8.3312
+        ],
+        [
+          6.1214,
+          8.3312
+        ],
+        [
+          6.1214,
+          9.3472
+        ],
+        [
+          5.8166,
+          9.3472
+        ]
+      ],
+      "h": 7.4676,
+      "riseIndex": 12
+    },
+    {
+      "path": [
+        [
+          6.1214,
+          8.3312
+        ],
+        [
+          6.4262,
+          8.3312
+        ],
+        [
+          6.4262,
+          9.3472
+        ],
+        [
+          6.1214,
+          9.3472
+        ]
+      ],
+      "h": 7.7343,
+      "riseIndex": 13
+    },
+    {
+      "path": [
+        [
+          6.4262,
+          8.3312
+        ],
+        [
+          6.731,
+          8.3312
+        ],
+        [
+          6.731,
+          9.3472
+        ],
+        [
+          6.4262,
+          9.3472
+        ]
+      ],
+      "h": 8.001,
+      "riseIndex": 14
+    },
+    {
+      "path": [
+        [
+          6.731,
+          8.3312
+        ],
+        [
+          7.0358,
+          8.3312
+        ],
+        [
+          7.0358,
+          9.3472
+        ],
+        [
+          6.731,
+          9.3472
+        ]
+      ],
+      "h": 8.2677,
+      "riseIndex": 15
+    }
+  ],
+  "metrics": {
+    "area": 286.66136216,
+    "volume": 856.07751269,
+    "above": [
+      286.66136216,
+      271.75898202,
+      251.43477819,
+      237.51928807,
+      226.64035942,
+      213.76566171
+    ],
+    "bands": [
+      14.90238014,
+      20.32420383,
+      13.91549012,
+      10.87892865,
+      12.87469771,
+      213.76566171
+    ]
+  },
+  "gross": {
+    "area": 294.83747484,
+    "volume": 881.98980638,
+    "above": [
+      294.83747484,
+      279.61647346,
+      258.43887079,
+      244.11874822,
+      233.05455516,
+      219.90887732
+    ],
+    "bands": [
+      15.22100138,
+      21.17760267,
+      14.32012257,
+      11.06419305,
+      13.14567784,
+      219.90887732
+    ]
+  },
+  "replace": [
+    "J1",
+    "J2",
+    "R03",
+    "R04",
+    "R05",
+    "R07",
+    "R09",
+    "R10",
+    "R11",
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+  ],
+  "areas": {
+    "R11": 3.79803927,
+    "R05": 5.29954432,
+    "R09": 6.98585482,
+    "R03": 3.7483356,
+    "R07": 3.00758283,
+    "J1": 0.04020078,
+    "J2": 0.03666991,
+    "R04": 0.22982428,
+    "R10": 0.55
+  },
+  "envelopeVolume": 882.76176193,
+  "netVolume": 870.7074347,
+  "dormerFrontVolume": 0.77195555,
+  "outlineArea": 317.84517076,
+  "heightThresholds": [
+    0,
+    1,
+    1.5,
+    1.8,
+    2,
+    2.2
+  ],
+  "baseCommit06C": "40ef69a402f651a8fcc11f9903cbec76afc19716",
+  "baseCommit06D": "829f59106cd4ccb15282c7c3cd56f0ea524204b8",
+  "arch005Hoods": {
+    "1-O008": {
+      "level": 1,
+      "facade": "E",
+      "template": "cap",
+      "center_in": [
+        526.0,
+        -32.0
+      ],
+      "head_local_in": 120.8356,
+      "trim_polys": 298,
+      "arch_polys": 64
+    },
+    "1-O012": {
+      "level": 1,
+      "facade": "E",
+      "template": "cap",
+      "center_in": [
+        764.0,
+        0.0
+      ],
+      "head_local_in": 120.8356,
+      "trim_polys": 298,
+      "arch_polys": 64
+    },
+    "2-O077": {
+      "level": 2,
+      "facade": "E",
+      "template": "east_spire",
+      "center_in": [
+        526.0,
+        -32.0
+      ],
+      "head_local_in": 115.7011,
+      "trim_polys": 241,
+      "arch_polys": 1133
+    },
+    "2-O081": {
+      "level": 2,
+      "facade": "E",
+      "template": "cap",
+      "center_in": [
+        764.0,
+        0.0
+      ],
+      "head_local_in": 115.7011,
+      "trim_polys": 298,
+      "arch_polys": 64
+    },
+    "2-O129": {
+      "level": 2,
+      "facade": "S",
+      "template": "south_roundel",
+      "center_in": [
+        896.0,
+        162.0
+      ],
+      "head_local_in": 124.8101,
+      "trim_polys": 606,
+      "arch_polys": 1125
+    }
+  },
+  "baseCommit06E": "ceeeae7fd35bd230400d5b8d847faee023c8ee91",
+  "arch007Modification": {
+    "classification": "OWNER_APPROVED_DESIGN_MODIFICATION",
+    "historicalStatus": "Intentional owner-approved departure from HABS Sheet 3 (replaces undocumented lower black circle W-R). Upper quatrefoil W-Q preserved unchanged.",
+    "windowId": "W-1",
+    "axisX_m": 14.2875,
+    "outerWallY_m": 18.161,
+    "innerWallY_m": 17.8816,
+    "wallThickness_m": 0.2794,
+    "width_m": 0.8,
+    "height_m": 1.48,
+    "sillZ_m": 9.3,
+    "headZ_m": 10.78,
+    "headStyle": "lancet",
+    "pattern": "diamond",
+    "throughWallOpening": true,
+    "transparentGlazing": true
+  },
+  "west_realignment": {
+    "scheme": "A",
+    "unified_axis_X_m": 14.2875,
+    "unified_axis_X_in": 562.5,
+    "window_spacing_mm": 2438.4,
+    "window_axes_X_m": [
+      11.8491,
+      14.2875,
+      16.7259
+    ],
+    "bay_shift_mm": -114.3,
+    "replaced_bay_roof_faces": [
+      "W1",
+      "W2",
+      "W3",
+      "W4",
+      "W5"
+    ]
+  },
+  "arch_011_bay_cornices": {
+    "west_tris": 478,
+    "south_tris": 370,
+    "west_roof_trimmed": [
+      "W1",
+      "W5"
+    ],
+    "south_roof_unchanged": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "hidden_flat_fascia_trim_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}
